@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body onload="addTabIndex()">
+
+    <div id="image">
+        Hover over or tab to an image below to display here.
+    </div>
+
+    <div class="gallery">
+        <img class="preview" src="images/brooklyn-bridge.jpg" alt="View of Brooklyn Brigde with skyline in the background on a clear day" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        
+        <img class="preview" src="images/central-park.jpg" alt="Open grassy area in Central Park with trees and city buildings in the background" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        
+        <img class="preview" src="images/grand-central-station.jpg" alt="Interior view of Grand Central Station with people walking and iconic architecture" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+        <img class="preview" src="images/lighthouse.jpg" alt="Lighthouse near the ocean on a cloudy day" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+        <img class="preview" src="images/nyc-brigde-timeout-market.jpg" alt="View of New York City bridge seen from Time Out Market with people and water nearby" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+        <img class="preview" src="images/statue-of-liberty.jpg" alt="Statue of Liberty standing tall against a blue sky" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+
+</body>
+</html>
